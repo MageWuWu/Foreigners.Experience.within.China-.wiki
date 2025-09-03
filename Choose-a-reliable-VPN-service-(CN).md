@@ -70,7 +70,7 @@ https://www.duyaoss.com
 Most providers listed on duyaoSS primarily serve local users, so English language options are generally unavailable. When using browser translation, you may encounter unusual characters or formatting issues. 
 ```
 
-<img width="1806" height="749" alt="image" src="https://github.com/user-attachments/assets/00f14349-25aa-496e-8d92-bafecfcdbf46" />
+<img width="727" height="528" alt="image" src="https://github.com/user-attachments/assets/a82ceb81-b942-4ca2-abf7-3970e6d8a741" />
 
 ```
 All providers will supply a website for downloading their app. Please download the version that best fits your own needs and device.
