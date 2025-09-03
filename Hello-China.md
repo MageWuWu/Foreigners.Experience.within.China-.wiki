@@ -1,1 +1,0 @@
-These could be most of my experience sharing for 3 years spending in China。
