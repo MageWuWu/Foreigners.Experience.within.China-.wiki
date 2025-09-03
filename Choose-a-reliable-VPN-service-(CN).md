@@ -59,7 +59,7 @@ https://www.duyaoss.com
 ```
 
 ### Sample AI Analysis Result
-<img width="1514" height="814" alt="image" src="https://github.com/user-attachments/assets/c21f0953-1071-475a-a396-952d4f2860b6" />
+<img width="1282" height="737" alt="image" src="https://github.com/user-attachments/assets/95ac0e64-69b2-4dc5-9f78-5359d7401ce3" />
 
 ## Important Disclaimer
 
