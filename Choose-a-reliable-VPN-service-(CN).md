@@ -78,8 +78,21 @@ All providers will supply a website for downloading their app. Please download t
 
 <img width="1521" height="754" alt="image" src="https://github.com/user-attachments/assets/9f2c8c06-2945-4965-ba47-b73f4373abb0" />
 
+```
+Obtain the corresponding download URL.
+```
 
+<img width="921" height="343" alt="image" src="https://github.com/user-attachments/assets/62daef60-63cb-4ffb-9e3d-51617de5d19c" />
 
+```
+import your URL
+```
+
+<img width="901" height="595" alt="image" src="https://github.com/user-attachments/assets/175c2d1d-61de-4687-ad51-82c034ba4af2" />
+
+```
+enjoy your surf!
+```
 
 ## Important Disclaimer
 
