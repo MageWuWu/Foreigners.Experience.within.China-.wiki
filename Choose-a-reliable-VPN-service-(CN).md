@@ -1,4 +1,3 @@
-
 # Unblocking Academic Resources from GFW
 
 ## Overview
@@ -60,6 +59,27 @@ https://www.duyaoss.com
 
 ### Sample AI Analysis Result
 <img width="1282" height="737" alt="image" src="https://github.com/user-attachments/assets/95ac0e64-69b2-4dc5-9f78-5359d7401ce3" />
+
+
+## Demonstration
+### For demonstration purposes, I have selected one option to illustrate how to navigate the site. 
+
+<img width="596" height="391" alt="image" src="https://github.com/user-attachments/assets/8e146da7-9793-4a27-8ddc-f6ef92ba368a" />
+
+```
+Most providers listed on duyaoSS primarily serve local users, so English language options are generally unavailable. When using browser translation, you may encounter unusual characters or formatting issues. 
+```
+
+<img width="1806" height="749" alt="image" src="https://github.com/user-attachments/assets/00f14349-25aa-496e-8d92-bafecfcdbf46" />
+
+```
+All providers will supply a website for downloading their app. Please download the version that best fits your own needs and device.
+```
+
+<img width="1521" height="754" alt="image" src="https://github.com/user-attachments/assets/9f2c8c06-2945-4965-ba47-b73f4373abb0" />
+
+
+
 
 ## Important Disclaimer
 
