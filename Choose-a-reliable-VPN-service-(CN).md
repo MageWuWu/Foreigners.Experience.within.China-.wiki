@@ -44,21 +44,22 @@ Given the vast number of options, manual evaluation can be overwhelming. I recom
 Here's an effective prompt structure for getting precise recommendations:
 
 ```
-I need help choosing a VPN that fits my needs:
+I need to choose a suitable VPN plan based on the following requirements:  
+- Carrier: China Unicom  
+- City: Nanjing  
+- Budget: 20 RMB per month  
+- Data: 100 GB  
+- Usage: Stable access to ChatGPT, Netflix, and YouTube  
 
-• Carrier: China Unicom
-• City: Nanjing
-• Budget: 20 RMB/month
-• Data: 100 GB/month
-• Usage: Access to ChatGPT, Netflix, and YouTube
+Based on these needs, which VPN provider and plan would be appropriate for me, and why? Please support your recommendation using information only from this website:  
+https://www.duyaoss.com
 
-Based on my needs, which VPN provider's plan is most suitable for me, and why? 
-Please refer primarily to the content on this website to support your response:
-https://www.duyaoss.com/
+（the website are originally in Chinese Don't use literal translations）
+
 ```
 
 ### Sample AI Analysis Result
-<img width="1484" alt="AI-Generated VPN Recommendation" src="https://github.com/user-attachments/assets/f9b902ea-e4b3-4773-8b04-e7a75de6ad72" />
+<img width="1340" height="900" alt="image" src="https://github.com/user-attachments/assets/fdcbafa7-fa29-46e9-a377-7c73925c34a0" />
 
 ## Important Disclaimer
 
