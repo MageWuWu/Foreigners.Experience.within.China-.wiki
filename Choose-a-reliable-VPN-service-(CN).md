@@ -76,7 +76,7 @@ Most providers listed on duyaoSS primarily serve local users, so English languag
 All providers will supply a website for downloading their app. Please download the version that best fits your own needs and device.
 ```
 
-<img width="1521" height="754" alt="image" src="https://github.com/user-attachments/assets/9f2c8c06-2945-4965-ba47-b73f4373abb0" />
+<img width="851" height="308" alt="image" src="https://github.com/user-attachments/assets/0422a769-ffa5-40cd-8137-3b4b55e754ff" />
 
 ```
 Obtain the corresponding download URL.
