@@ -21,7 +21,7 @@ You can choose these online shopping platforms based on your personal needs.
 
 ---
 
-Shared Bikes
+## Shared Bikes
 Convenient and affordable, shared bikes (like Meituan Bike, Hello Bike, or Qingju Bike) are a popular way to get around cities in China. Simply use a mobile app to unlock and pay.
 
 ---
