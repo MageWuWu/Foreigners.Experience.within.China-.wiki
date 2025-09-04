@@ -18,11 +18,11 @@ While there are numerous free VPN solutions available—such as finding URLs on 
 
 ### Educational Video
 For a comprehensive understanding of the current landscape, I highly recommend watching this informative video:
-- 🎥 [Understanding VPN Options in China](https://www.youtube.com/watch?v=kf90r28t4f0)
+-  [Understanding VPN Options in China](https://www.youtube.com/watch?v=kf90r28t4f0)
 
 ### Testing Data and Analysis
 Special thanks to the author of DuyaoSS for compiling and sharing extensive testing data:
-- 📊 [DuyaoSS VPN Testing Database](https://www.duyaoss.com)
+-  [DuyaoSS VPN Testing Database](https://www.duyaoss.com)
 
 > **Translation Note:** The original content is in Chinese. Use your browser's translation feature for English access. In this context, "airport" (机场) is a colloquial term for VPN services.
 
@@ -96,7 +96,7 @@ enjoy your surf!
 
 ## Important Disclaimer
 
-⚠️ **Legal Notice:** All resources and recommendations provided in this guide are intended exclusively for:
+ **Legal Notice:** All resources and recommendations provided in this guide are intended exclusively for:
 - Foreign tourists seeking internet access
 - International researchers requiring academic resources
 - Business professionals needing industry-specific tools
