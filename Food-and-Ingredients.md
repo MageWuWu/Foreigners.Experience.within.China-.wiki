@@ -1,4 +1,4 @@
-Choosing Where to Eat
+## Choosing Where to Eat
 
 If you are a student, your school cafeteria is highly recommended — it offers both affordable prices and reliable food safety standards.
 
