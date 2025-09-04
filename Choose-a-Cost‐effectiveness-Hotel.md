@@ -13,7 +13,7 @@ A real example comparing prices for the **Shuguang Wei Hotel (Nanjing Confucius 
 
 This price difference is common and occurs for several strategic reasons:
 
-#### 🧩 Key Reasons:
+#### Key Reasons:
 1. **Market Focus & Competition**
    - **Ctrip** primarily serves the domestic Chinese market, where it holds a strong position and can maintain higher pricing.
    - **Trip.com** targets international users and must compete with global platforms (e.g., Booking.com, Agoda, Expedia), often using lower prices to attract customers.
